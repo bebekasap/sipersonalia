@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Manajemen</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS untuk Sticky Footer -->
+    <style>
+        body {
+            display: flex; /* Mengubah body menjadi flex container */
+            flex-direction: column; /* Mengatur item flex agar berjejer secara vertikal */
+            min-height: 100vh; /* Memastikan body setidaknya setinggi viewport */
+            margin: 0; /* Menghilangkan margin default body */
+        }
+        .wrapper {
+            flex: 1; /* Konten utama akan mengambil sisa ruang yang tersedia, mendorong footer ke bawah */
+        }
+        /* Styling tambahan untuk header agar terlihat lebih baik */
+        header {
+            background-color: #d0d0d0; /* Warna biru Bootstrap primary */
+            color: rgb(48, 42, 42);
+            padding: 1rem;
+            text-align: center;
+        }
+        /* Styling untuk paragraf konten agar terlihat lebih jelas */
+        main p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        /* Styling untuk footer */
+        footer {
+            background-color: #343a40; /* Warna abu-abu gelap Bootstrap dark */
+            color: white;
+            padding: 1.5rem 0; /* Padding vertikal untuk footer */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sistem Informasi Manajemen Karyawan</h1>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <!-- Navbar Brand bisa ditambahkan di sini, misal logo atau nama aplikasi -->
+            <a class="navbar-brand" href="#">Sistem Informasi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="dashboard.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Edit Bio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Manajemen
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="hrdb.php">Personalia</a></li>
+                            <li><a class="dropdown-item" href="produksi.php">Produksi</a></li>
+                            <li><a class="dropdown-item" href="sarpras.php">Sarana Prasarana</a></li>
+                        </ul>
+                    </li>
+                    <!-- Item nav yang kosong dihapus -->
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Wrapper untuk konten utama agar mendorong footer ke bawah -->
+    <div class="wrapper container py-4">
+        <main>
+            <h2>Selamat Datang di Sistem Informasi Manajemen Karyawan</h2>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+            <p>tolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontolkontol</p>
+        </main>
+    </div>
+
+    <footer class="text-center">
+        <p class="mb-0">© 2025 PT Harmoni TECH Indonesia. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle (popper.js included) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
